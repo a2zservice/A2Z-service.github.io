@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A2Z Service — Industrial Painting, Scaffolding &amp; Interior</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { background: #090d16; color: #f3f4f6; font-family: system-ui, -apple-system, sans-serif; }
+        .card { background: #111827; border: 1px solid rgba(56, 189, 248, 0.22); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+    <header class="sticky top-0 z-40 bg-[#090d16]/95 border-b border-sky-500/20">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+            <a href="#home" class="font-black tracking-wide text-lg text-white">A2Z <span class="text-amber-400">SERVICE</span></a>
+            <div class="flex items-center gap-2 text-xs sm:text-sm">
+                <a href="tel:+917414983106" class="px-3 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold">7414983106</a>
+                <a href="https://wa.me/917414983106" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-emerald-500 text-slate-950 font-bold">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="max-w-6xl mx-auto px-4 py-12">
+        <div class="inline-block px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-bold mb-4">
+            Owner: Ashutosh Sapkal &bull; GSTIN: Update in Code
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
+            Industrial Painting, Scaffolding &amp; Interior Contracting
+        </h1>
+        <p class="text-gray-300 max-w-2xl mb-6">
+            Heavy-duty industrial coatings, sand blasting, scaffolding erection, and residential/commercial interior execution.
+        </p>
+        <div class="flex flex-wrap gap-3 text-sm">
+            <a href="tel:+918550906759" class="px-4 py-2.5 rounded-xl card text-sky-300 font-semibold">Alt Call: +91 8550906759</a>
+            <a href="https://youtube.com/@ashutoshsapkal6604?si=b0CKa7_T90on6RyA" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl card text-red-300 font-semibold">YouTube</a>
+            <a href="https://www.instagram.com/ab_a2z_service?cnvx=MWJtcjN0Nm9iNmJ4cw==" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl card text-pink-300 font-semibold">@ab_a2z_service</a>
+        </div>
+    </section>
+
+    <section id="media" class="max-w-6xl mx-auto px-4 py-8">
+        <div class="card rounded-2xl p-5 mb-6">
+            <h2 class="text-xl font-extrabold text-white mb-2">Upload Site Photo / Video (Device Demo)</h2>
+            <p class="text-xs text-gray-400 mb-4">
+                Static GitHub Pages वर अपलोड केलेले फोटो/व्हिडिओ सध्या या फोनच्या ब्राउझरमध्ये सेव्ह होतात; इतरांना पाठवायचे असल्यास JSON Snapshot वापरा.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <input id="media-title" type="text" placeholder="Work title (e.g., Tank Coating)" class="px-3 py-2.5 rounded-xl bg-[#090d16] border border-gray-700 text-sm text-white">
+                <input id="media-file" type="file" accept="image/*,video/mp4,video/webm" class="px-3 py-2 rounded-xl bg-[#090d16] border border-gray-700 text-xs text-gray-300">
+                <button id="add-media-btn" type="button" class="px-4 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-extrabold text-sm">Add to Showcase</button>
+            </div>
+            <div class="flex flex-wrap gap-2 mt-4">
+                <button id="export-btn" type="button" class="px-3 py-2 rounded-lg bg-slate-800 border border-sky-400/40 text-sky-300 text-xs font-bold">Export JSON Snapshot</button>
+                <label class="px-3 py-2 rounded-lg bg-slate-800 border border-emerald-400/40 text-emerald-300 text-xs font-bold cursor-pointer">
+                    Import JSON Snapshot
+                    <input id="import-file" type="file" accept="application/json" class="hidden">
+                </label>
+            </div>
+        </div>
+        <div id="media-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <section id="quote" class="max-w-6xl mx-auto px-4 py-10">
+        <form id="quote-form" class="card rounded-2xl p-6 space-y-3 max-w-2xl">
+            <h2 class="text-xl font-extrabold text-white">Instant WhatsApp Quote</h2>
+            <input id="q-name" required placeholder="Your Name / Company" class="w-full px-3.5 py-2.5 rounded-xl bg-[#090d16] border border-gray-700 text-sm text-white">
+            <input id="q-site" required placeholder="Site Location / MIDC" class="w-full px-3.5 py-2.5 rounded-xl bg-[#090d16] border border-gray-700 text-sm text-white">
+            <textarea id="q-msg" rows="3" placeholder="Painting / Scaffolding / Interior details..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#090d16] border border-gray-700 text-sm text-white"></textarea>
+            <button type="submit" class="w-full py-3 rounded-xl bg-emerald-500 text-slate-950 font-extrabold text-sm">Send Quote on WhatsApp</button>
+        </form>
+    </section>
+
+    <footer class="border-t border-gray-800 py-6 text-center text-xs text-gray-400">
+        &copy; 2026 A2Z Service &bull; Owner: Ashutosh Sapkal &bull; GSTIN: Update in Code
+    </footer>
+
+    <script>
+        const KEY = 'a2z_media_v1';
+        const grid = document.getElementById('media-grid');
+        const load = () => JSON.parse(localStorage.getItem(KEY) || '[]');
+        const save = (list) => { localStorage.setItem(KEY, JSON.stringify(list)); render(); };
+
+        function render() {
+            const list = load();
+            if (!list.length) {
+                grid.innerHTML = '<div class="card rounded-xl p-4 text-sm text-gray-400">No uploaded photos/videos yet. Add one above.</div>';
+                return;
+            }
+            grid.innerHTML = list.map(item => `
+                <div class="card rounded-xl p-3 space-y-2">
+                    <div class="text-sm font-bold text-white">${item.title}</div>
+                    ${item.type.startsWith('video/')
+                        ? `<video src="${item.data}" controls class="w-full h-48 object-cover rounded-lg bg-black"></video>`
+                        : `<img src="${item.data}" alt="${item.title}" class="w-full h-48 object-cover rounded-lg">`
+                    }
+                </div>
+            `).join('');
+        }
+
+        document.getElementById('add-media-btn').addEventListener('click', () => {
+            const title = document.getElementById('media-title').value.trim() || 'Site Work';
+            const file = document.getElementById('media-file').files[0];
+            if (!file) return alert('आधी फोटो किंवा व्हिडिओ निवडा.');
+            const reader = new FileReader();
+            reader.onload = () => {
+                const list = load();
+                list.unshift({ title, type: file.type || 'image/jpeg', data: reader.result });
+                save(list);
+            };
+            reader.readAsDataURL(file);
+        });
+
+        document.getElementById('export-btn').addEventListener('click', () => {
+            const blob = new Blob([JSON.stringify(load())], { type: 'application/json' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'a2z-snapshot.json';
+            a.click();
+        });
+
+        document.getElementById('import-file').addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                try { save(JSON.parse(reader.result)); } catch { alert('Invalid JSON file'); }
+            };
+            reader.readAsText(file);
+        });
+
+        document.getElementById('quote-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('q-name').value.trim();
+            const site = document.getElementById('q-site').value.trim();
+            const msg = document.getElementById('q-msg').value.trim();
+            const text = encodeURIComponent(`Hello A2Z Service, Name: ${name}, Site: ${site}, Details: ${msg}`);
+            window.open(`https://wa.me/917414983106?text=${text}`, '_blank', 'noopener,noreferrer');
+        });
+
+        render();
+    </script>
+</body>
+</html>
